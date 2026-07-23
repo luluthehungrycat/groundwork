@@ -1,0 +1,8 @@
+name: groundwork
+version: 1.0.0
+description: "Crisis detection, therapy skill routing, and tone enforcement for emotional support conversations. Companion to the therapy skills in the dr-k Hermes profile."
+author: "@mo"
+hooks:
+  - pre_gateway_dispatch
+  - pre_llm_call
+  - transform_llm_output
